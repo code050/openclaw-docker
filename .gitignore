@@ -1,0 +1,5 @@
+# Secrets
+.env
+
+# Data (lokale state, niet committen)
+data/
